@@ -8,8 +8,8 @@ class Af < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/smykla-skalski/af/releases/download/v0.11.178/af_0.11.178_darwin_amd64.tar.gz"
-      sha256 "488ebef646bb259c9b9660993aefbd193af760bf0d2f410f3fb794e0ae17b58f"
+      url "https://github.com/smykla-skalski/af/archive/refs/tags/v0.11.180.tar.gz"
+      sha256 "0ae2788d0112258fdc84d2d3db3d430162c3d5b6678fcf70b50ef27892555668"
     end
     if Hardware::CPU.arm?
       url "https://github.com/smykla-skalski/af/releases/download/v0.11.178/af_0.11.178_darwin_arm64.tar.gz"
