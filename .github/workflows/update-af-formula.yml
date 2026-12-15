@@ -140,6 +140,8 @@ jobs:
           trap cleanup EXIT
 
           brew tap-new "${temp_tap}"
+          # Homebrew refuses to load formulae from an untrusted tap.
+          brew trust "${temp_tap}"
           cp Formula/af.rb "$(brew --repository "${temp_tap}")/Formula/af.rb"
 
           HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_FROM_API=1 brew audit --strict "${temp_tap}/af"
