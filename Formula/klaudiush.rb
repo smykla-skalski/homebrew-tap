@@ -5,13 +5,13 @@
 class Klaudiush < Formula
   desc "Validation dispatcher for Claude Code hooks"
   homepage "https://github.com/smykla-skalski/klaudiush"
-  version "1.44.38"
+  version "1.44.39"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.38/klaudiush_1.44.38_darwin_amd64.tar.gz"
-      sha256 "0a0865183eae645bc896339a1a7d5028842470a22276a5c42cf7d4bb445070d6"
+      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.39/klaudiush_1.44.39_darwin_amd64.tar.gz"
+      sha256 "0b9495351b80f94447aaad682f795b08c6e8cb061f1d918f3cfcd5beaa033a7b"
 
       define_method(:install) do
         bin.install "klaudiush"
@@ -19,8 +19,8 @@ class Klaudiush < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.38/klaudiush_1.44.38_darwin_arm64.tar.gz"
-      sha256 "9fd4632778ef45ea93d9569af1ab51ff15444e62c063c2825eb05852d67ba053"
+      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.39/klaudiush_1.44.39_darwin_arm64.tar.gz"
+      sha256 "54351f9a1420b2447511c3d63e0290d8c46b8aa4ac89d2e68f6c4f05de683134"
 
       define_method(:install) do
         bin.install "klaudiush"
@@ -31,16 +31,16 @@ class Klaudiush < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.38/klaudiush_1.44.38_linux_amd64.tar.gz"
-      sha256 "c30e7d575d9fc50a32ca2425f07c0d10670bcf1ca0810cd8757047a9df000c46"
+      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.39/klaudiush_1.44.39_linux_amd64.tar.gz"
+      sha256 "1a73c85cc322d0fe12764b189318b7797e4e2a91c9d8f12d13ead8bdd3754723"
       define_method(:install) do
         bin.install "klaudiush"
         generate_completions_from_executable(bin/"klaudiush", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.38/klaudiush_1.44.38_linux_arm64.tar.gz"
-      sha256 "556ce7b150eb5de5432e82db1672eef4a4471b9983a4e4619bc4ff7f2b64b9cb"
+      url "https://github.com/smykla-skalski/klaudiush/releases/download/v1.44.39/klaudiush_1.44.39_linux_arm64.tar.gz"
+      sha256 "c79761e1c1aa646ff7c2bc530fa4771815aad4e28fe99387db1e055d862d47c1"
       define_method(:install) do
         bin.install "klaudiush"
         generate_completions_from_executable(bin/"klaudiush", "completion")
